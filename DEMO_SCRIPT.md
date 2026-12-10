@@ -1,4 +1,4 @@
-# Demo Video Script — Solana Token Hotline (Twilio Voice AI Hackathon, Track 1)
+# Demo Video Script — Solana Token Hotline
 
 **Target length:** 2:30 (150 seconds)
 **Format:** Narrated walkthrough built from real screenshots of the live app
@@ -6,13 +6,12 @@ at `http://localhost:3101` (1920×1080), natural male voiceover (Helio voice,
 TTS), on-screen section captions. It is a slideshow of real captures, not a
 live screen recording — the screenshots are the actual running app, and the
 narration describes only what the app does.
-**Hackathon:** Twilio Voice AI Hackathon, Track 1: The Voice AI Agent
 **What to show, in order:** the hotline concept, a live BONK briefing in the
 browser demo, the memo + callback + goodbye transcript, the Twilio wiring.
 
 > Recording notes: all figures quoted are the live CoinGecko figures visible
 > in the screenshots at recording time (2026-12-10 ~12:10 UTC); prices will
-> differ at judging time — do not quote them as fixed. Do not narrate
+> differ over time — do not quote them as fixed. Do not narrate
 > anything the app does not actually do. Do not claim a live phone number
 > exists: the video states plainly that the Twilio trial number is the one
 > remaining human step.
@@ -26,12 +25,12 @@ browser demo, the memo + callback + goodbye transcript, the Twilio wiring.
 **Narration (approx. 25 s):**
 > "Solana has thousands of tokens, and the information you need about any of
 > them is scattered across five different sites. Now imagine you could just
-> phone someone and ask. This is the Solana Token Hotline — a voice AI agent
-> for the Twilio Voice AI Hackathon. You call a number, say a token — BONK —
+> phone someone and ask. This is the Solana Token Hotline — a voice AI agent.
+> You call a number, say a token — BONK —
 > and the agent answers with a live briefing: price, market cap, liquidity,
 > and a risk score. No app, no wallet, no website. Just a phone call."
 
-**Actions:** Hold on the hero; caption: "Solana Token Hotline — Track 1: The Voice AI Agent".
+**Actions:** Hold on the hero; caption: "Solana Token Hotline — due diligence, over the phone".
 
 ## 0:25–1:20 — Live demo: a BONK briefing
 
@@ -62,7 +61,7 @@ Point at the price, market cap, liquidity and risk score lines in the agent's re
 > screen, every figure linked to its source. They can book a callback — call
 > me back at this number — or dictate a voice note, hands free. The whole
 > call is logged, turn by turn, with the intent the agent understood each
-> time. That transcript is the audit trail: judges can read exactly what the
+> time. That transcript is the audit trail: you can read exactly what the
 > agent heard, and exactly what it said."
 
 **Actions:** Hold on the memo panel, then the result card; caption: "Memo · Callback · Voice note · Full transcript".
@@ -82,7 +81,7 @@ Point at the price, market cap, liquidity and risk score lines in the agent's re
 > research — and let the agent do the boring part first."
 
 **On screen (end card, hold 5 s):** Project name, GitHub repo URL, live demo URL,
-"Data by CoinGecko · Twilio Voice AI Hackathon, Track 1".
+"Data by CoinGecko".
 
 ---
 

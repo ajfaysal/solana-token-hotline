@@ -43,7 +43,7 @@ export default function VoiceDemo() {
     setMicSupported(getSpeechRecognition() !== null);
   }, []);
 
-  // Deep-link a sample call for screenshots / judges: ?sample=bonk runs one
+  // Deep-link a sample call for screenshots / demos: ?sample=bonk runs one
   // BONK briefing; ?sample=full runs BONK → memo → callback → goodbye.
   const sampledRef = useRef(false);
   useEffect(() => {

@@ -24,7 +24,7 @@ const CAPABILITIES = [
   },
   {
     title: "Full call transcript",
-    body: "Every turn is logged with its classified intent, for phone calls and browser demos alike. Judges can read exactly what the agent heard and said.",
+    body: "Every turn is logged with its classified intent, for phone calls and browser demos alike. Anyone can read exactly what the agent heard and said.",
   },
 ];
 
@@ -39,7 +39,7 @@ export default function Home() {
     <div className="space-y-8">
       {/* Hero */}
       <section className="rounded-2xl border border-ink-700 bg-gradient-to-br from-ink-900 via-ink-900 to-[#2a0e1e] p-6 sm:p-10">
-        <p className="text-xs font-bold uppercase tracking-widest text-hotline">Twilio Voice AI Hackathon · Track 1: The Voice AI Agent</p>
+        <p className="text-xs font-bold uppercase tracking-widest text-hotline">Voice AI Agent · Twilio Conversation Relay</p>
         <h1 className="mt-3 max-w-3xl text-3xl font-extrabold leading-tight tracking-tight text-white sm:text-5xl">
           Solana Token Hotline — due diligence, over the phone.
         </h1>

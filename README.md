@@ -1,9 +1,5 @@
 # Solana Token Hotline — Voice AI Agent
 
-**Twilio Voice AI Hackathon — Track 1: The Voice AI Agent**
-Hackathon: 1 Dec 2026 – 25 Jan 2027 5:00 PM PT · Winners announced 19 Feb 2027 ·
-$30,000 cash · Track 1: 1st $7,500 / 2nd $3,000.
-
 Call the hotline, say a token — `BONK` — and a voice AI agent answers with a
 live due-diligence briefing: price, market cap, liquidity and a risk score,
 from real CoinGecko data. Then it texts you the memo, books a callback, or
@@ -140,8 +136,8 @@ rule-based engine (no API key needed):
 The dashboard at `/` has a working in-browser voice demo: microphone via
 the Web Speech API (Chrome/Edge) plus a typed-chat fallback that runs the
 exact same agent turn loop, a live transcript with classified intents, the
-token result card, the written memo, and the call log. Deep links for
-judges and screenshots: `/?sample=bonk` runs one BONK briefing;
+token result card, the written memo, and the call log. Deep links:
+`/?sample=bonk` runs one BONK briefing;
 `/?sample=full` runs BONK → memo → callback → goodbye.
 
 ## Screenshots
@@ -216,15 +212,4 @@ WebSocket session.
 - `lib/llm.ts` — optional OpenAI rephrasing (never required)
 - `server/relay.ts` — standalone Twilio Conversation Relay server (HTTP + WS)
 - `tests/` — vitest suite (47 tests)
-- `DEMO_SCRIPT.md`, `SUBMISSION.md`, `docs/TEST_RESULTS.md`
-
-## Submission checklist (for the owner, at submission time only)
-
-- [ ] Create a public GitHub repo and push this folder (local git repo is
-      ready; nothing has been pushed — repo creation is a human step)
-- [ ] Create a free Twilio trial account + trial number, point its voice
-      webhook at the public `/api/twiml` URL, set `RELAY_WS_URL`
-- [ ] Deploy the app somewhere public so the demo link stays up during judging
-- [ ] Submit on Devpost (Twilio Voice AI Hackathon, Track 1) with
-      `demo-video.mp4` and the screenshots from `public/screenshots/`
-- [ ] A phone number judges can call — the trial number from the step above
+- `DEMO_SCRIPT.md`, `docs/TEST_RESULTS.md`
